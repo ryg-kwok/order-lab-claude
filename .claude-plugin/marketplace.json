@@ -1,0 +1,15 @@
+{
+  "name": "order-lab",
+  "description": "Order Lab: an expert team for a one-person business, inside Claude Code.",
+  "owner": {
+    "name": "Order Lab",
+    "url": "https://en-preview.order-lab.com"
+  },
+  "plugins": [
+    {
+      "name": "order-lab",
+      "source": "./claude-plugin",
+      "description": "Order Lab's expert team for a one-person business, inside Claude Code."
+    }
+  ]
+}

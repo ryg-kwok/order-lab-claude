@@ -1,6 +1,6 @@
 {
   "name": "order-lab",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Order Lab's expert team for a one-person business: price an offer, check a sales page, write and score first messages, reply to “How much?”, run a Monday review. Uses the Order Lab MCP server.",
   "author": {
     "name": "Order Lab",

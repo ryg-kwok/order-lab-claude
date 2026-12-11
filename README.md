@@ -11,7 +11,7 @@ In Claude Code:
 /plugin install order-lab@order-lab
 ```
 
-This adds the Order Lab MCP server and five skills (price-my-offer, review-my-page, first-10-messages, reply-to-how-much, monday-review). Claude uses them on its own when a request fits, or you can ask for them by name.
+This adds the Order Lab MCP server and six skills (forecast-my-idea, price-my-offer, review-my-page, first-10-messages, reply-to-how-much, monday-review). Claude uses them on its own when a request fits, or you can ask for them by name.
 
 Just the tools, without the plugin:
 

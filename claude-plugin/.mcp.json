@@ -2,7 +2,7 @@
   "mcpServers": {
     "order-lab": {
       "type": "http",
-      "url": "https://en-preview.order-lab.com/mcp"
+      "url": "https://en.order-lab.com/mcp"
     }
   }
 }

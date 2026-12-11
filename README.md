@@ -16,10 +16,10 @@ This adds the Order Lab MCP server and five skills (price-my-offer, review-my-pa
 Just the tools, without the plugin:
 
 ```
-claude mcp add --transport http order-lab https://en-preview.order-lab.com/mcp
+claude mcp add --transport http order-lab https://en.order-lab.com/mcp
 ```
 
-Setup for Claude, ChatGPT, Codex, Cursor, VS Code, Antigravity and Gemini CLI: https://en-preview.order-lab.com/connect/
+Setup for Claude, ChatGPT, Codex, Cursor, VS Code, Antigravity and Gemini CLI: https://en.order-lab.com/connect/
 
 ## What it is
 
